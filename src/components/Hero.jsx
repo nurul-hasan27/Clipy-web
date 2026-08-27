@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from "react";
 
-export default function Hero({ onDownload }) {
+export default function Hero() {
   const [downloading, setDownloading] = useState(false);
   const [showDark, setShowDark] = useState(false);
   const [isHovering, setIsHovering] = useState(false);
@@ -16,7 +16,10 @@ export default function Hero({ onDownload }) {
 
   const handleDownload = () => {
     setDownloading(true);
-    onDownload();
+
+    window.location.href =
+      "https://github.com/nurul-hasan27/Clipy/releases/latest/download/Clipy.dmg";
+
     setTimeout(() => setDownloading(false), 1800);
   };
 
@@ -25,11 +28,12 @@ export default function Hero({ onDownload }) {
   return (
     <section
       style={{
-        background: "#fbfbfd",
-        paddingTop: 72,
+        // background: "#fbfbfd",
+        paddingTop: 120,
         paddingBottom: 48,
         overflow: "hidden",
         position: "relative",
+        paddingBottom: 200,
       }}
     >
       {/* very subtle Apple-like top glow */}
@@ -39,8 +43,8 @@ export default function Hero({ onDownload }) {
           position: "absolute",
           inset: 0,
           pointerEvents: "none",
-          background:
-            "radial-gradient(1000px 500px at 50% -8%, rgba(0,113,227,0.07) 0%, transparent 62%), radial-gradient(800px 400px at 85% 10%, rgba(255,120,40,0.04) 0%, transparent 60%), radial-gradient(700px 380px at 12% 18%, rgba(120,130,255,0.05) 0%, transparent 60%)",
+          // background:
+          //   "radial-gradient(1000px 500px at 50% -8%, rgba(0,113,227,0.07) 0%, transparent 62%), radial-gradient(800px 400px at 85% 10%, rgba(255,120,40,0.04) 0%, transparent 60%), radial-gradient(700px 380px at 12% 18%, rgba(120,130,255,0.05) 0%, transparent 60%)",
         }}
       />
       {/* hairline top */}
@@ -56,57 +60,23 @@ export default function Hero({ onDownload }) {
           textAlign: "center",
         }}
       >
-        {/* Eyebrow — Apple style minimal pill */}
-        <div style={{ display: "inline-flex", alignItems: "center", gap: 8, marginBottom: 22 }}>
-          <span
-            style={{
-              display: "inline-flex",
-              alignItems: "center",
-              gap: 8,
-              background: "rgba(0,113,227,0.08)",
-              border: "1px solid rgba(0,113,227,0.14)",
-              color: "#0071e3",
-              padding: "5px 12px 5px 8px",
-              borderRadius: 980,
-              fontSize: 12,
-              fontWeight: 600,
-              letterSpacing: "-0.01em",
-            }}
-          >
-            <span
-              style={{
-                background: "#0071e3",
-                color: "white",
-                padding: "2px 7px",
-                borderRadius: 980,
-                fontSize: 10,
-                fontWeight: 700,
-                letterSpacing: "0.06em",
-                textTransform: "uppercase",
-              }}
-            >
-              New
-            </span>
-            Clipy 2.0 — instant search &amp; dark mode
-          </span>
-        </div>
 
         {/* Headline — Apple SF Pro like */}
         <h1
           style={{
             fontFamily:
               '-apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif',
-            fontSize: "clamp(40px, 6.2vw, 68px)",
-            fontWeight: 600,
-            lineHeight: 1.05,
-            letterSpacing: "-0.04em",
+            fontSize: "clamp(40px, 6.2vw, 71.5px)",
+            fontWeight: 700,
+            lineHeight: 1.15,
+            letterSpacing: "0.01em",
             color: "#1d1d1f",
             textWrap: "balance",
           }}
         >
-          Everything you copy.
+          The clipboard
           <br />
-          <span style={{ color: "#1d1d1f" }}>Nothing forgotten.</span>
+          <span style={{ color: "#1d1d1f" }}>macOS forgot to build.</span>
         </h1>
 
         {/* Subheadline — spec copy, Apple style */}
@@ -116,7 +86,7 @@ export default function Hero({ onDownload }) {
             margin: "16px auto 0",
             fontFamily:
               '-apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif',
-            fontSize: "clamp(17px, 2vw, 21px)",
+            fontSize: "clamp(30.25px, 12vw, 30.25px)",
             lineHeight: 1.43,
             fontWeight: 400,
             letterSpacing: "-0.022em",
@@ -124,35 +94,35 @@ export default function Hero({ onDownload }) {
             textWrap: "balance",
           }}
         >
-          Clipy keeps your clipboard history beautifully organized,
-          <br className="hero-br" />
-          so the thing you copied five minutes ago — or five days ago — is always within reach.
+        Clipy keeps your clipboard history organized, 
+        <br className="hero-br" />
+        so everything you copy is always within reach.
+
         </p>
 
         {/* CTAs — Apple blue pills */}
         <div
           style={{
             display: "flex",
-            gap: 12,
+            gap: 30,
             justifyContent: "center",
             flexWrap: "wrap",
-            marginTop: 28,
+            marginTop: 48,
           }}
         >
-          <button
-            onClick={handleDownload}
+          <a
+            href="https://github.com/nurul-hasan27/Clipy/releases/latest/download/Clipy.dmg"
             aria-label="Download Clipy for Mac"
             style={{
               appearance: "none",
-              background: downloading ? "#0077ed" : "#0071e3",
+              background: "#0071e3",
               color: "white",
               border: "none",
               borderRadius: 980,
-              padding: "13px 24px",
-              fontSize: 17,
+              padding: "19px 35px",
+              fontSize: 27.5,
               lineHeight: 1,
-              fontWeight: 400,
-              letterSpacing: "-0.022em",
+              fontWeight: 600,
               fontFamily:
                 '-apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif',
               display: "inline-flex",
@@ -160,27 +130,28 @@ export default function Hero({ onDownload }) {
               justifyContent: "center",
               minWidth: 164,
               cursor: "pointer",
+              textDecoration: "none",
               transition: "all 0.18s ease",
               boxShadow: "0 1px 2px rgba(0,0,0,0.06)",
             }}
             onMouseEnter={(e) => (e.currentTarget.style.background = "#0077ed")}
             onMouseLeave={(e) => (e.currentTarget.style.background = "#0071e3")}
           >
-            {downloading ? "Downloading…" : "Download Clipy"}
-          </button>
+            Download
+          </a>
 
           <a
-            href="#features"
+            href="https://github.com/nurul-hasan27/Clipy" 
+            target="_blank"
             style={{
               background: "white",
               color: "#0071e3",
-              border: "1px solid rgba(0,113,227,0.28)",
+              border: "1px solid #0071e3",
               borderRadius: 980,
-              padding: "12px 24px",
-              fontSize: 17,
+              padding: "19px 35px",
+              fontSize: 20,
               lineHeight: 1,
               fontWeight: 400,
-              letterSpacing: "-0.022em",
               fontFamily:
                 '-apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif',
               display: "inline-flex",
@@ -205,7 +176,7 @@ export default function Hero({ onDownload }) {
 
         <p
           style={{
-            marginTop: 12,
+            marginTop: 5,
             fontSize: 12,
             lineHeight: 1.33,
             color: "#6e6e73",
@@ -214,7 +185,7 @@ export default function Hero({ onDownload }) {
             letterSpacing: "-0.01em",
           }}
         >
-          Free download · macOS 13+ · ~8 MB · Private by design
+          Free download · macOS 13+ · ~3 MB · Private by design
         </p>
 
         {/* Visual stage */}
@@ -222,7 +193,7 @@ export default function Hero({ onDownload }) {
           ref={stageRef}
           onMouseEnter={() => setIsHovering(true)}
           onMouseLeave={() => setIsHovering(false)}
-          onClick={() => setShowDark((v) => !v)}
+          // onClick={() => setShowDark((v) => !v)}
           role="button"
           tabIndex={0}
           aria-label="Toggle between light and dark mode preview. Hover to see dark mode."
@@ -234,7 +205,7 @@ export default function Hero({ onDownload }) {
           }}
           style={{
             position: "relative",
-            marginTop: 48,
+            marginTop: 58,
             width: "100%",
             maxWidth: 1100,
             marginInline: "auto",
@@ -255,8 +226,8 @@ export default function Hero({ onDownload }) {
               transform: "translate(-50%, -50%)",
               width: "92%",
               height: "78%",
-              background:
-                "radial-gradient(ellipse at 50% 55%, rgba(0,113,227,0.10) 0%, rgba(0,113,227,0.05) 35%, transparent 68%)",
+              // background:
+              //   "radial-gradient(ellipse at 50% 55%, rgba(0,113,227,0.10) 0%, rgba(0,113,227,0.05) 35%, transparent 68%)",
               filter: "blur(28px)",
               pointerEvents: "none",
               zIndex: 0,
@@ -271,14 +242,14 @@ export default function Hero({ onDownload }) {
               aspectRatio: "2400 / 1600",
               borderRadius: 18,
               overflow: "hidden",
-              background: "#f5f5f7",
+              // background: "#f5f5f7",
               transform: "translateZ(0)",
               zIndex: 1,
             }}
           >
             {/* Light — primary */}
             <img
-              src="/images/hero-light.png"
+              src="/images/light.png"
               alt="Clipy on MacBook Pro — light mode showing clipboard grid with search and categories"
               width={2400}
               height={1600}
@@ -297,17 +268,17 @@ export default function Hero({ onDownload }) {
                 objectFit: "cover",
                 objectPosition: "center top",
                 opacity: activeDark ? 0 : 1,
-                transform: activeDark ? "scale(0.985)" : "scale(1)",
-                filter: activeDark ? "blur(6px) saturate(0.9)" : "blur(0)",
-                transition:
-                  "opacity 0.75s cubic-bezier(0.16,1,0.3,1), transform 0.75s cubic-bezier(0.16,1,0.3,1), filter 0.75s ease",
-                willChange: "opacity, transform, filter",
+                // transform: activeDark ? "scale(0.985)" : "scale(1)",
+                // filter: activeDark ? "blur(6px) saturate(0.9)" : "blur(0)",
+                // transition:
+                  // "opacity 0.75s cubic-bezier(0.16,1,0.3,1), transform 0.75s cubic-bezier(0.16,1,0.3,1), filter 0.75s ease",
+                // willChange: "opacity, transform, filter",
               }}
             />
 
             {/* Dark — reveals on hover */}
             <img
-              src="/images/hero-dark.png"
+              src="/images/dark.png"
               alt="Clipy on MacBook Pro — dark mode showing clipboard grid"
               width={2400}
               height={1600}
@@ -325,11 +296,11 @@ export default function Hero({ onDownload }) {
                 objectFit: "cover",
                 objectPosition: "center top",
                 opacity: activeDark ? 1 : 0,
-                transform: activeDark ? "scale(1)" : "scale(1.02)",
+                // transform: activeDark ? "scale(1)" : "scale(1.02)",
                 filter: activeDark ? "blur(0) saturate(1)" : "blur(8px) saturate(0.85)",
-                transition:
-                  "opacity 0.75s cubic-bezier(0.16,1,0.3,1), transform 0.85s cubic-bezier(0.16,1,0.3,1), filter 0.75s ease",
-                willChange: "opacity, transform, filter",
+                // transition:
+                  // "opacity 0.75s cubic-bezier(0.16,1,0.3,1), transform 0.85s cubic-bezier(0.16,1,0.3,1), filter 0.75s ease",
+                // willChange: "opacity, transform, filter",
               }}
             />
 
@@ -339,118 +310,15 @@ export default function Hero({ onDownload }) {
               style={{
                 position: "absolute",
                 inset: 0,
-                background:
-                  "linear-gradient(105deg, transparent 30%, rgba(255,255,255,0.18) 46%, rgba(255,255,255,0.08) 52%, transparent 62%)",
+                // background:
+                //   "linear-gradient(105deg, transparent 30%, rgba(255,255,255,0.18) 46%, rgba(255,255,255,0.08) 52%, transparent 62%)",
                 opacity: activeDark ? 0 : isHovering ? 1 : 0,
-                transform: `translateX(${activeDark ? "100%" : isHovering ? "0%" : "-36%"})`,
+                // transform: `translateX(${activeDark ? "100%" : isHovering ? "0%" : "-36%"})`,
                 transition: "transform 1.1s cubic-bezier(0.16,1,0.3,1), opacity 0.5s ease",
                 pointerEvents: "none",
                 mixBlendMode: "overlay",
               }}
             />
-
-            {/* Mode indicator pills — Apple segmented control style */}
-            <div
-              style={{
-                position: "absolute",
-                top: 14,
-                left: "50%",
-                transform: "translateX(-50%)",
-                display: "inline-flex",
-                alignItems: "center",
-                gap: 2,
-                background: "rgba(255,255,255,0.84)",
-                backdropFilter: "blur(20px) saturate(1.4)",
-                WebkitBackdropFilter: "blur(20px) saturate(1.4)",
-                border: "1px solid rgba(0,0,0,0.08)",
-                boxShadow: "0 4px 16px rgba(0,0,0,0.10), 0 1px 3px rgba(0,0,0,0.08)",
-                borderRadius: 980,
-                padding: 3,
-                zIndex: 3,
-              }}
-            >
-              <span
-                style={{
-                  padding: "5px 14px",
-                  borderRadius: 980,
-                  fontSize: 12,
-                  fontWeight: 600,
-                  letterSpacing: "-0.01em",
-                  fontFamily:
-                    '-apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif',
-                  background: !activeDark ? "#1d1d1f" : "transparent",
-                  color: !activeDark ? "white" : "#6e6e73",
-                  transition: "all 0.35s cubic-bezier(0.16,1,0.3,1)",
-                  minWidth: 58,
-                  textAlign: "center",
-                }}
-              >
-                Light
-              </span>
-              <span
-                style={{
-                  padding: "5px 14px",
-                  borderRadius: 980,
-                  fontSize: 12,
-                  fontWeight: 600,
-                  letterSpacing: "-0.01em",
-                  fontFamily:
-                    '-apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif',
-                  background: activeDark ? "#1d1d1f" : "transparent",
-                  color: activeDark ? "white" : "#6e6e73",
-                  transition: "all 0.35s cubic-bezier(0.16,1,0.3,1)",
-                  minWidth: 58,
-                  textAlign: "center",
-                }}
-              >
-                Dark
-              </span>
-            </div>
-
-            {/* Hover hint */}
-            <div
-              style={{
-                position: "absolute",
-                bottom: 14,
-                left: "50%",
-                transform: "translateX(-50%)",
-                display: "inline-flex",
-                alignItems: "center",
-                gap: 8,
-                background: "rgba(29,29,31,0.88)",
-                backdropFilter: "blur(16px)",
-                WebkitBackdropFilter: "blur(16px)",
-                color: "white",
-                padding: "7px 14px",
-                borderRadius: 980,
-                fontSize: 12,
-                fontWeight: 500,
-                letterSpacing: "-0.01em",
-                fontFamily:
-                  '-apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif',
-                boxShadow: "0 4px 12px rgba(0,0,0,0.16)",
-                opacity: isHovering ? 0 : 1,
-                transition: "opacity 0.3s ease, transform 0.3s ease",
-                pointerEvents: "none",
-                whiteSpace: "nowrap",
-                zIndex: 3,
-              }}
-            >
-              <span
-                style={{
-                  width: 16,
-                  height: 16,
-                  borderRadius: 999,
-                  background: "rgba(255,255,255,0.18)",
-                  display: "grid",
-                  placeItems: "center",
-                  fontSize: 10,
-                }}
-              >
-                ◐
-              </span>
-              Hover to see dark mode — or tap
-            </div>
           </div>
 
           {/* Reflection — subtle Apple product page reflection */}
@@ -462,8 +330,8 @@ export default function Hero({ onDownload }) {
               right: "5%",
               bottom: -18,
               height: 28,
-              background:
-                "linear-gradient(to bottom, rgba(0,0,0,0.08) 0%, rgba(0,0,0,0.02) 45%, transparent 100%)",
+              // background:
+              //   "linear-gradient(to bottom, rgba(0,0,0,0.08) 0%, rgba(0,0,0,0.02) 45%, transparent 100%)",
               filter: "blur(8px)",
               borderRadius: "50%",
               pointerEvents: "none",
@@ -473,59 +341,6 @@ export default function Hero({ onDownload }) {
             }}
           />
         </div>
-
-        {/* Quote — like Paste reference */}
-        <figure
-          style={{
-            marginTop: 36,
-            maxWidth: 640,
-            marginInline: "auto",
-            textAlign: "center",
-          }}
-        >
-          <blockquote
-            style={{
-              fontFamily:
-                '-apple-system, BlinkMacSystemFont, "SF Pro Display", "Georgia", serif',
-              fontSize: "clamp(18px, 2.6vw, 24px)",
-              lineHeight: 1.28,
-              fontWeight: 500,
-              letterSpacing: "-0.022em",
-              color: "#1d1d1f",
-              textWrap: "balance",
-            }}
-          >
-            “Clipy is the best clipboard manager for Mac and iPhone users, period.”
-          </blockquote>
-          <figcaption
-            style={{
-              marginTop: 12,
-              fontFamily:
-                '-apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif',
-              fontSize: 13,
-              lineHeight: 1.4,
-              color: "#6e6e73",
-              letterSpacing: "-0.01em",
-            }}
-          >
-            <strong style={{ fontWeight: 600, color: "#1d1d1f" }}>Harry Guinness</strong>{" "}
-            <span style={{ color: "#86868b" }}>Zapier</span>
-            <span
-              aria-hidden="true"
-              style={{
-                display: "inline-block",
-                width: 3,
-                height: 3,
-                borderRadius: 99,
-                background: "#86868b",
-                verticalAlign: "middle",
-                marginInline: 8,
-                opacity: 0.6,
-              }}
-            />
-            <span style={{ fontSize: 12 }}>Early Clipy user</span>
-          </figcaption>
-        </figure>
       </div>
 
       <style>{`

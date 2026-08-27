@@ -2,8 +2,8 @@
 :root {
   /* Colors */
   --bg: #ffffff;
-  --bg-subtle: #fafafb;
-  --bg-muted: #f4f4f5;
+  --bg-subtle: #ffffff;
+  --bg-muted: #ffffff;
   --bg-card: #ffffff;
   --fg: #0a0a0f;
   --fg-muted: #71717b;
@@ -16,7 +16,7 @@
   /* Accent — warm indigo/violet */
   --accent: #6d5bff;
   --accent-hover: #5a4ae6;
-  --accent-soft: #ede9ff;
+  --accent-soft: rgba(116, 174, 255, 0.452);
   --accent-glow: rgba(109, 91, 255, 0.18);
   --accent-gradient: linear-gradient(135deg, #6d5bff 0%, #a78bfa 55%, #c084fc 100%);
   --accent-gradient-hover: linear-gradient(135deg, #5a4ae6 0%, #8b5cf6 55%, #a78bfa 100%);

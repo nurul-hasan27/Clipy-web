@@ -5,14 +5,13 @@ import Footer from "./components/Footer";
 
 export default function App() {
   return (
-    <>
-      <Navbar/>
+    <div className="cs">
+      <Navbar />
       <main>
-        <Hero/>
-        {/* <ProductShowcase /> */}
+        <Hero />
         <PrivacySection />
       </main>
       <Footer />
-    </>
+    </div>
   );
 }

@@ -20,6 +20,11 @@ body{margin:0}
 .cs-act .cs-btn{height:62px;font-size:20px}.cs-act .cs-pri{padding:0 36px;font-size:26px;font-weight:600}
 .cs-line{padding:0 34px;color:#0066CC;box-shadow:inset 0 0 0 1px #0071E3}.cs-line:hover{background:rgba(0,113,227,.07)}
 .cs-fine{margin-top:16px;font-size:14px;color:var(--sec)}
+.cs-help{max-width:440px;margin:20px auto 0;text-align:left;font-size:15px}
+.cs-help details{border-top:1px solid rgba(20,30,60,.1)}.cs-help details:last-child{border-bottom:1px solid rgba(20,30,60,.1)}
+.cs-help summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;font-weight:600;cursor:pointer;list-style:none}.cs-help summary::-webkit-details-marker{display:none}
+.cs-help summary::after{content:"";flex:none;width:7px;height:7px;margin:-4px 5px 0 0;border:solid var(--sec);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .2s}.cs-help [open]>summary::after{margin-top:4px;transform:rotate(225deg)}
+.cs-help-body{display:grid;gap:10px;padding:2px 0 16px;color:var(--sec);text-wrap:pretty}.cs-help ol{display:grid;gap:6px;margin:0;padding-left:22px}
 .cs-mac{position:relative;display:block;width:min(972px,92%);margin:52px auto 0}
 .cs-mac::before{content:"";position:absolute;inset:12% 9% 6%;border-radius:40px;box-shadow:0 46px 110px 26px rgba(20,34,80,.24)}
 .cs-shot{position:relative;display:block;transition:opacity .55s ease}.cs-shot+.cs-shot{position:absolute;inset:0;opacity:0}

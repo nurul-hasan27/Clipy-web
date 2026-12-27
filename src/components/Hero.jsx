@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { DOWNLOAD, REPO } from "../lib/links";
 import { SleepingCat, StretchingCat } from "./Cats";
+import InstallHelp from "./InstallHelp";
 
 export default function Hero() {
   const [dark, setDark] = useState(false);
@@ -25,7 +26,10 @@ export default function Hero() {
             See how it works
           </a>
         </div>
-        <p className="cs-fine">Free download · macOS 13+ · ~3 MB · Private by design</p>
+        <p className="cs-fine">
+          Free download · macOS 13+ · Apple silicon (M1 or newer) · ~6 MB · Private by design
+        </p>
+        <InstallHelp />
 
         {/* Hover previews dark mode; click or tap keeps it on */}
         <button

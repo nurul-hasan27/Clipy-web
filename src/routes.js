@@ -10,7 +10,7 @@ export const ROUTES = [
     Page: Home,
     title: "Clipurr: clipboard history for Mac",
     description:
-      "Clipurr keeps everything you copy on your Mac and easy to find again. Private, offline, and yours for one payment after a 7-day free trial.",
+      "Everything you copy, one shortcut away. What you copy stays on your Mac. Free for 7 days, then pay once.",
   },
   {
     path: "/privacy",

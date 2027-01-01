@@ -10,7 +10,7 @@ The website for Clipurr, a private clipboard history app for Mac.
 
 ## When Clipurr is in the App Store
 
-Paste its link into `APP_STORE_URL` in [`src/lib/site.js`](src/lib/site.js). Every "Coming soon" label then becomes a working button. Prices and contact details are in the same file.
+Paste its link into `APP_STORE_URL` in [`src/lib/site.js`](src/lib/site.js). Until then, the store buttons show a short "coming soon" message. Prices and contact details are in the same file.
 
 ## Run it
 

@@ -1,19 +1,19 @@
-import CompareSection from "../components/CompareSection";
+import Compare from "../components/Compare";
+import Features from "../components/Features";
 import Hero from "../components/Hero";
-import HowSection from "../components/HowSection";
-import OfflineSection from "../components/OfflineSection";
-import PriceSection from "../components/PriceSection";
-import PrivacySection from "../components/PrivacySection";
+import Keys from "../components/Keys";
+import Price from "../components/Price";
+import Private from "../components/Private";
 
 export default function Home() {
   return (
     <>
       <Hero />
-      <HowSection />
-      <OfflineSection />
-      <CompareSection />
-      <PrivacySection />
-      <PriceSection />
+      <Keys />
+      <Features />
+      <Private />
+      <Compare />
+      <Price />
     </>
   );
 }

@@ -2,7 +2,7 @@ import { EMAIL } from "../lib/site";
 
 export default function Support() {
   return (
-    <article className="cs-doc">
+    <article className="wb-doc">
       <h1>Support</h1>
       <p>
         Need a hand with Clipurr? Email <a href={`mailto:${EMAIL}?subject=Clipurr`}>{EMAIL}</a> and

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { EMAIL, GITHUB, LINKEDIN } from "../lib/site";
-import { SleepingCat } from "./Cats";
+import Cat from "./Cat";
 import StoreButton from "./StoreButton";
 
 function Wordmark() {
@@ -31,7 +31,7 @@ function Wordmark() {
     >
       <img src="/images/wordmark.webp" width="2880" height="1110" alt="" loading="lazy" />
       <span className="cs-cat">
-        <SleepingCat />
+        <Cat pose="sleep" />
       </span>
       <span className="cs-said">
         <i>
@@ -56,7 +56,7 @@ export default function Footer() {
               <br /> Nothing forgotten.
             </h2>
             <p>A beautifully crafted clipboard manager for Mac.</p>
-            <StoreButton />
+            <StoreButton className="cs-btn cs-pri" />
           </div>
           <nav aria-label="Clipurr">
             <h3>Clipurr</h3>
@@ -81,11 +81,13 @@ export default function Footer() {
 
         <div className="cs-end">
           <span>Clipurr © 2027 · Built for people who copy too much.</span>
-          <span>Your clipboard is yours.</span>
-          <small>
+          <div>
+            <span>Your clipboard is yours.</span>
+          </div>
+          <span style={{ flexBasis: "100%", fontSize: 12 }}>
             Apple, Mac, macOS and App Store are trademarks of Apple Inc., registered in the U.S.
             and other countries and regions.
-          </small>
+          </span>
         </div>
       </div>
     </footer>

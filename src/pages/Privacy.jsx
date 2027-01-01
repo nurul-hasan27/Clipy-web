@@ -2,9 +2,9 @@ import { EMAIL } from "../lib/site";
 
 export default function Privacy() {
   return (
-    <article className="cs-doc">
+    <article className="wb-doc">
       <h1>Privacy policy</h1>
-      <p className="cs-date">Last updated: 1 January 2027</p>
+      <p className="wb-date">Last updated: 1 January 2027</p>
       <p>
         Clipurr keeps a history of what you copy so you can use it again. That history stays on
         your Mac. We don’t collect any data from the app.

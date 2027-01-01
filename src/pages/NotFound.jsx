@@ -1,16 +1,16 @@
-import { SleepingCat } from "../components/Cats";
+import Cat from "../components/Cat";
 
 export default function NotFound() {
   return (
-    <div className="cs-lost">
-      <div className="ws-cat">
-        <SleepingCat />
+    <section className="wb-lost">
+      <div className="cat-black">
+        <Cat pose="sleep" />
       </div>
       <h1>Nothing here but a nap.</h1>
-      <p>This page doesn’t exist.</p>
-      <a className="cs-btn cs-pri" href="/">
+      <p className="wb-sub">This page doesn’t exist.</p>
+      <a className="wb-get" href="/">
         Go to the home page
       </a>
-    </div>
+    </section>
   );
 }

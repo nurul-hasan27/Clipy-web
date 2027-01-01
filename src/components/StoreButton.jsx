@@ -1,15 +1,19 @@
+import { useContext } from "react";
 import { APP_STORE_URL } from "../lib/site";
+import { ComingSoon } from "../lib/store";
 
-// A working button once the app is in the store; until then a label that isn't clickable.
-export default function StoreButton({
-  className = "cs-btn cs-pri",
-  live = "Get it on the Mac App Store",
-  soon = "Coming soon to the Mac App Store",
-}) {
-  if (!APP_STORE_URL) return <span className={`${className} cs-soon`}>{soon}</span>;
+export default function StoreButton({ className = "wb-get", label, children = "View in Mac App Store" }) {
+  const comingSoon = useContext(ComingSoon);
+  if (!APP_STORE_URL) {
+    return (
+      <button type="button" className={className} aria-label={label} onClick={comingSoon}>
+        {children}
+      </button>
+    );
+  }
   return (
-    <a className={className} href={APP_STORE_URL}>
-      {live}
+    <a className={className} href={APP_STORE_URL} aria-label={label}>
+      {children}
     </a>
   );
 }

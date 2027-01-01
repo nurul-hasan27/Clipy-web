@@ -1,60 +1,29 @@
-import { useState } from "react";
-import { SleepingCat, StretchingCat } from "./Cats";
+import usePrice from "../lib/usePrice";
+import Cat from "./Cat";
 import StoreButton from "./StoreButton";
 
 export default function Hero() {
-  const [dark, setDark] = useState(false);
-
+  const price = usePrice();
   return (
-    <section className="cs-hero">
-      <div className="cs-w">
-        <h1>
-          The clipboard
-          <br /> macOS forgot to build.
-        </h1>
-        <p className="cs-sub">
-          Clipurr keeps your clipboard history organized,
-          <br /> so everything you copy is always within reach.
-        </p>
-
-        <div className="cs-act">
-          <StoreButton />
-          <a className="cs-btn cs-line" href="#how">
-            See how it works
-          </a>
-        </div>
-        <p className="cs-fine">
-          Free for 7 days, then pay once · macOS 13+ · Apple silicon (M1 or newer) · Private by
-          design
-        </p>
-
-        {/* Hover previews dark mode; click or tap keeps it on */}
-        <button
-          type="button"
-          className="cs-mac"
-          data-on={dark ? "yes" : "no"}
-          aria-pressed={dark}
-          aria-label="Preview Clipurr in dark mode"
-          onClick={() => setDark((on) => !on)}
-        >
-          <span className="cs-shot">
-            <img
-              src="/images/mac-light.webp"
-              width="2684"
-              height="1704"
-              alt="Clipurr open on a MacBook in light mode, with a black cat stretching on top of the window"
-            />
-            <span className="cs-live">
-              <StretchingCat />
-            </span>
-          </span>
-          <span className="cs-shot">
-            <img src="/images/mac-dark.webp" width="2684" height="1704" alt="" />
-            <span className="cs-live">
-              <SleepingCat />
-            </span>
-          </span>
-        </button>
+    <section className="wb-hero">
+      <h1>
+        The clipboard
+        <br /> macOS forgot to build.
+      </h1>
+      <p className="wb-sub">Everything you copy, one shortcut away.</p>
+      <StoreButton />
+      <p className="wb-fine">Free for 7 days. Then {price}, once.</p>
+      <div className="wb-mac">
+        <img
+          src="/images/mac-day.webp"
+          width="2880"
+          height="1900"
+          fetchPriority="high"
+          alt="Clipurr open on a MacBook, showing text, links, pictures and files as a grid of tiles"
+        />
+        <span className="wb-cat cat-black" style={{ left: "61.1%", top: "6%", width: "11.8%" }}>
+          <Cat pose="stretch" />
+        </span>
       </div>
     </section>
   );

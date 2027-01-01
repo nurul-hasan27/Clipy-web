@@ -1,27 +1,28 @@
-# Clipy — Clipboard for Mac
-> ** ** 
-> **The clipboard macOS forgot to build.**
-> ** **
+# Clipurr website
 
-Clipy remembers the things you copy, so you don't have to.
+The website for Clipurr, a private clipboard history app for Mac.
 
-Copy it. Lose it. Need it again?
-Clipy has your back.
+| Page | What it's for |
+|---|---|
+| `/` | Home page |
+| `/privacy` | Privacy policy (the App Store listing links here) |
+| `/support` | Help and contact (use as the App Store support link) |
 
-> **Note:** “Clipy” is a name used solely for this personal/creative project. This project does not claim ownership, trademark rights, affiliation, endorsement, or association with any existing product, company, or brand using the same or a similar name.
+## When Clipurr is in the App Store
+
+Paste its link into `APP_STORE_URL` in [`src/lib/site.js`](src/lib/site.js). Every "Coming soon" label then becomes a working button. Prices and contact details are in the same file.
+
+## Run it
+
+```bash
+npm install
+npm run dev
+```
+
+`npm run build` writes finished HTML for every page to `dist`. On Vercel, page addresses use the project's production domain automatically.
+
+Built with React and Vite. Fonts are served from the site itself, so visiting it contacts no third parties.
 
 ---
 
-All download buttons trigger a real DMG download via `/download`.
-
----
-
-## 🛠 Tech Stack
-
-- **React 19** + **Vite 8**
-- Plain **CSS** (design tokens via CSS variables)
-- **Lucide React** for icons
-
----
-
-Personal project — no license asserted.
+Personal project, no license asserted.

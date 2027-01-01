@@ -5,13 +5,13 @@ const ITEMS = [
     Icon: HardDrive,
     fill: "linear-gradient(#4FA6FF,#0A6CF0)",
     title: "Local-first experience",
-    text: "Your history stays on your device. No unnecessary cloud sync.",
+    text: "Your history stays on your device. There’s no cloud sync.",
   },
   {
     Icon: UserX,
     fill: "linear-gradient(#FFAE45,#F27A12)",
     title: "No account required",
-    text: "Try Clipy without signing up for anything.",
+    text: "There’s nothing to sign in to.",
   },
   {
     Icon: Lock,
@@ -34,8 +34,8 @@ export default function PrivacySection() {
           <br /> is yours.
         </h2>
         <p className="cs-lead">
-          Clipy is designed to keep your clipboard history on your Mac. Your copied content
-          shouldn't need to live on someone else's server.
+          Clipurr is designed to keep your clipboard history on your Mac. Your copied content
+          shouldn’t need to live on someone else’s server.
         </p>
         <ul className="cs-list">
           {ITEMS.map(({ Icon, fill, title, text }) => (
@@ -50,6 +50,9 @@ export default function PrivacySection() {
             </li>
           ))}
         </ul>
+        <a className="cs-more" href="/privacy">
+          Read the privacy policy
+        </a>
       </div>
     </section>
   );

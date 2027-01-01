@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
-import { DOWNLOAD, EMAIL, GITHUB, LINKEDIN, RELEASES, REPO } from "../lib/links";
+import { EMAIL, GITHUB, LINKEDIN } from "../lib/site";
 import { SleepingCat } from "./Cats";
+import StoreButton from "./StoreButton";
 
 function Wordmark() {
   const [said, setSaid] = useState("");
@@ -11,7 +12,7 @@ function Wordmark() {
   const copy = async () => {
     let message = "Copied. Now press ⌘V";
     try {
-      await navigator.clipboard.writeText("Clipy");
+      await navigator.clipboard.writeText("Clipurr");
     } catch {
       message = "Could not copy here";
     }
@@ -25,10 +26,10 @@ function Wordmark() {
       type="button"
       className="cs-word"
       data-said={said ? "yes" : "no"}
-      aria-label="Copy the word Clipy"
+      aria-label="Copy the word Clipurr"
       onClick={copy}
     >
-      <img src="/images/wordmark.webp" width="2880" height="1574" alt="" loading="lazy" />
+      <img src="/images/wordmark.webp" width="2880" height="1110" alt="" loading="lazy" />
       <span className="cs-cat">
         <SleepingCat />
       </span>
@@ -55,16 +56,15 @@ export default function Footer() {
               <br /> Nothing forgotten.
             </h2>
             <p>A beautifully crafted clipboard manager for Mac.</p>
-            <a className="cs-btn cs-pri" href={DOWNLOAD}>
-              Download for Mac
-            </a>
+            <StoreButton />
           </div>
-          <nav aria-label="Clipy">
-            <h3>Clipy</h3>
+          <nav aria-label="Clipurr">
+            <h3>Clipurr</h3>
             <ul>
-              <li><a href={REPO}>How it works</a></li>
-              <li><a href={RELEASES}>Releases</a></li>
-              <li><a href="#privacy">Privacy</a></li>
+              <li><a href="/#how">How it works</a></li>
+              <li><a href="/#price">Price</a></li>
+              <li><a href="/privacy">Privacy policy</a></li>
+              <li><a href="/support">Support</a></li>
             </ul>
           </nav>
           <nav aria-label="Contact">
@@ -72,7 +72,7 @@ export default function Footer() {
             <ul>
               <li><a href={LINKEDIN}>LinkedIn</a></li>
               <li><a href={GITHUB}>GitHub</a></li>
-              <li><a href={EMAIL}>Email</a></li>
+              <li><a href={`mailto:${EMAIL}`}>Email</a></li>
             </ul>
           </nav>
         </div>
@@ -80,11 +80,12 @@ export default function Footer() {
         <Wordmark />
 
         <div className="cs-end">
-          <span>Clipy © 2026 · Built for people who copy too much.</span>
-          <div>
-            <span>Terms</span>
-            <span>Your clipboard is yours.</span>
-          </div>
+          <span>Clipurr © 2027 · Built for people who copy too much.</span>
+          <span>Your clipboard is yours.</span>
+          <small>
+            Apple, Mac, macOS and App Store are trademarks of Apple Inc., registered in the U.S.
+            and other countries and regions.
+          </small>
         </div>
       </div>
     </footer>

@@ -145,3 +145,89 @@ export function SleepingCat() {
     </svg>
   );
 }
+
+export function LoafingCat() {
+  const id = useId();
+  const ref = useRef(null);
+  useCat(ref, "loaf");
+
+  return (
+    <svg ref={ref} data-cat="loaf" viewBox="0 0 1435 1015" aria-hidden="true">
+      <defs>
+        <linearGradient id={`${id}-fur`} gradientUnits="userSpaceOnUse" x1="0" y1="290" x2="0" y2="750">
+          <stop offset="0" style={{ stopColor: "var(--c-top)" }} />
+          <stop offset=".55" style={{ stopColor: "var(--c-mid)" }} />
+          <stop offset="1" style={{ stopColor: "var(--c-low)" }} />
+        </linearGradient>
+        <linearGradient id={`${id}-tail`} gradientUnits="userSpaceOnUse" x1="0" y1="600" x2="0" y2="940">
+          <stop offset="0" style={{ stopColor: "var(--c-t1)" }} />
+          <stop offset="1" style={{ stopColor: "var(--c-t2)" }} />
+        </linearGradient>
+        <radialGradient id={`${id}-shade`}>
+          <stop offset="0" stopColor="#26315E" stopOpacity=".42" />
+          <stop offset="1" stopColor="#26315E" stopOpacity="0" />
+        </radialGradient>
+        <linearGradient id={`${id}-set`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#F9C35B" />
+          <stop offset="1" stopColor="#EE7E5E" />
+        </linearGradient>
+      </defs>
+      <g>
+        <ellipse cx="820" cy="738" rx="430" ry="44" fill={`url(#${id}-shade)`} />
+        <path data-n="tail" d="M1100 600 L1150 760" transform="translate(10 14)" fill="none" stroke="#26315E" strokeOpacity=".13" strokeWidth="108" strokeLinecap="round" strokeLinejoin="round" />
+        <path data-n="tail" d="M1100 600 L1150 760" fill="none" stroke="var(--c-line)" strokeWidth="100" strokeLinecap="round" strokeLinejoin="round" />
+        <path data-n="tail" d="M1100 600 L1150 760" fill="none" stroke={`url(#${id}-tail)`} strokeWidth="74" strokeLinecap="round" strokeLinejoin="round" />
+        <g data-n="body">
+          <path d="M690 735 C680 560 750 445 850 420 C900 391 958 382 1010 386 C1110 397 1172 468 1192 560 C1208 640 1186 718 1108 727 H930 C860 740 800 737 690 735 Z" fill={`url(#${id}-fur)`} stroke="var(--c-line)" strokeWidth="13" strokeLinecap="round" strokeLinejoin="round" />
+          <path d="M892 418 C930 402 975 397 1010 402 C1062 408 1108 436 1138 476" fill="none" stroke="var(--c-hi)" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" strokeOpacity=".7" />
+          <path d="M1050 508 C982 512 950 560 957 610 C962 640 975 656 996 666" fill="none" stroke="var(--c-line)" strokeWidth="13" strokeLinecap="round" strokeLinejoin="round" />
+          <path d="M1040 527 C1000 532 974 566 975 604" fill="none" stroke="var(--c-hi)" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" strokeOpacity=".45" />
+        </g>
+        <path d="M1000 667 C950 650 912 674 915 700 C918 722 935 728 960 728 H1080" fill={`url(#${id}-fur)`} stroke="var(--c-line)" strokeWidth="13" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M941 688 C932 694 931 704 935 711" fill="none" stroke="var(--c-line)" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+        <g data-n="chest">
+          <path d="M505 700 C488 640 500 560 560 520 H880 L896 722 H545 C520 735 510 722 505 700 Z" fill={`url(#${id}-fur)`} />
+          <path d="M508 700 C488 640 500 560 560 520" fill="none" stroke="var(--c-line)" strokeWidth="13" strokeLinecap="round" strokeLinejoin="round" />
+        </g>
+        <path d="M860 610 C800 645 700 650 670 690 C655 716 680 743 722 744 C792 746 872 735 916 690" fill={`url(#${id}-fur)`} stroke="var(--c-line)" strokeWidth="13" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M700 703 C691 709 690 719 694 727 M727 706 C719 712 718 721 722 729" fill="none" stroke="var(--c-line)" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M498 690 C498 650 542 640 590 646 C642 654 668 692 644 726 C610 742 560 742 522 728 C506 721 498 706 498 690 Z" fill={`url(#${id}-fur)`} stroke="var(--c-line)" strokeWidth="13" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M612 706 C619 711 621 718 618 726 M634 696 C642 702 645 710 642 718" fill="none" stroke="var(--c-line)" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
+        <g transform="translate(0 -76) rotate(10 680 510)">
+          <g data-n="head">
+            <path d="M470 500 C445 450 430 392 431 360 C432 341 448 341 470 343 C510 348 545 364 566 382 C610 353 660 346 704 353 C726 318 760 282 793 269 C813 263 825 285 832 310 C845 350 852 390 850 424 C880 460 890 510 880 550 C864 620 780 656 690 666 C600 673 510 652 483 602 C465 570 463 530 470 500 Z" fill={`url(#${id}-fur)`} stroke="var(--c-line)" strokeWidth="13" strokeLinecap="round" strokeLinejoin="round" />
+            <path d="M449 362 C482 368 512 386 532 408 L508 422 L512 432 L498 446 L501 458 L487 486 C465 450 449 402 449 362 Z M802 288 C822 322 837 372 836 418 L822 398 L816 402 L800 380 L793 386 L780 372 L757 370 C766 336 782 307 802 288 Z" fill="var(--c-ear)" />
+            <path d="M588 389 C622 370 662 364 700 369" fill="none" stroke="var(--c-hi)" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" strokeOpacity=".7" />
+            <g transform="rotate(-9 573 556)">
+              <g data-n="lid" data-y="556">
+                <path d="M544 556 H602 C601 586 585 594 573 594 C561 594 545 586 544 556 Z" fill="var(--c-eye)" stroke="var(--c-line)" strokeWidth="8" strokeLinejoin="round" />
+                <path d="M557 556 H589 C588 578 580 584 573 584 C566 584 558 578 557 556 Z" fill="var(--c-pupil)" />
+                <circle cx="582" cy="566" r="6" fill="#fff" />
+              </g>
+              <path d="M537 556 H609" fill="none" stroke="var(--c-line)" strokeWidth="13" strokeLinecap="round" strokeLinejoin="round" />
+            </g>
+            <g transform="rotate(-9 750 527)">
+              <g data-n="lid" data-y="527">
+                <path d="M721 527 H779 C778 557 762 565 750 565 C738 565 722 557 721 527 Z" fill="var(--c-eye)" stroke="var(--c-line)" strokeWidth="8" strokeLinejoin="round" />
+                <path d="M734 527 H766 C765 549 757 555 750 555 C743 555 735 549 734 527 Z" fill="var(--c-pupil)" />
+                <circle cx="759" cy="537" r="6" fill="#fff" />
+              </g>
+              <path d="M714 527 H786" fill="none" stroke="var(--c-line)" strokeWidth="13" strokeLinecap="round" strokeLinejoin="round" />
+            </g>
+            <path d="M629 606 C638 628 668 626 672 598 C682 621 712 616 717 590" fill="none" stroke="var(--c-line)" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
+            <path d="M646 575 C654 567 675 564 685 568 C685 580 676 592 668 594 C658 592 648 585 646 575 Z" fill="var(--c-nose)" />
+            <path d="M502 588 L420 606 M507 618 L445 652 M836 528 C862 515 900 512 930 518 M836 558 C870 556 900 565 920 575" fill="none" stroke="var(--c-line)" strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
+          </g>
+        </g>
+        <g data-n="float" data-x="1190" data-y="250" transform="translate(1190 250)">
+          <path d="M-60 0 A60 60 0 0 1 60 0 Z" fill={`url(#${id}-set)`} />
+          <g stroke="var(--c-dusk)" strokeWidth="10" strokeLinecap="round">
+            <path d="M-88 20 H88" />
+            <path d="M-58 44 H58" />
+            <path d="M-28 68 H28" />
+          </g>
+        </g>
+      </g>
+    </svg>
+  );
+}

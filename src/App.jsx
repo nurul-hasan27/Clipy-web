@@ -1,15 +1,14 @@
-import Navbar from "./components/Navbar";
-import Hero from "./components/Hero";
-import PrivacySection from "./components/PrivacySection";
 import Footer from "./components/Footer";
+import Navbar from "./components/Navbar";
+import { pageFor } from "./routes";
 
-export default function App() {
+export default function App({ path }) {
+  const { Page } = pageFor(path);
   return (
     <div className="cs">
       <Navbar />
       <main>
-        <Hero />
-        <PrivacySection />
+        <Page />
       </main>
       <Footer />
     </div>

@@ -1,7 +1,6 @@
 import { useState } from "react";
-import { DOWNLOAD, REPO } from "../lib/links";
 import { SleepingCat, StretchingCat } from "./Cats";
-import InstallHelp from "./InstallHelp";
+import StoreButton from "./StoreButton";
 
 export default function Hero() {
   const [dark, setDark] = useState(false);
@@ -14,22 +13,20 @@ export default function Hero() {
           <br /> macOS forgot to build.
         </h1>
         <p className="cs-sub">
-          Clipy keeps your clipboard history organized,
+          Clipurr keeps your clipboard history organized,
           <br /> so everything you copy is always within reach.
         </p>
 
         <div className="cs-act">
-          <a className="cs-btn cs-pri" href={DOWNLOAD} aria-label="Download Clipy for Mac">
-            Download
-          </a>
-          <a className="cs-btn cs-line" href={REPO}>
+          <StoreButton />
+          <a className="cs-btn cs-line" href="#how">
             See how it works
           </a>
         </div>
         <p className="cs-fine">
-          Free download · macOS 13+ · Apple silicon (M1 or newer) · ~6 MB · Private by design
+          Free for 7 days, then pay once · macOS 13+ · Apple silicon (M1 or newer) · Private by
+          design
         </p>
-        <InstallHelp />
 
         {/* Hover previews dark mode; click or tap keeps it on */}
         <button
@@ -37,7 +34,7 @@ export default function Hero() {
           className="cs-mac"
           data-on={dark ? "yes" : "no"}
           aria-pressed={dark}
-          aria-label="Preview Clipy in dark mode"
+          aria-label="Preview Clipurr in dark mode"
           onClick={() => setDark((on) => !on)}
         >
           <span className="cs-shot">
@@ -45,7 +42,7 @@ export default function Hero() {
               src="/images/mac-light.webp"
               width="2684"
               height="1704"
-              alt="Clipy open on a MacBook in light mode, with a black cat stretching on top of the window"
+              alt="Clipurr open on a MacBook in light mode, with a black cat stretching on top of the window"
             />
             <span className="cs-live">
               <StretchingCat />

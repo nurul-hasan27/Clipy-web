@@ -17,6 +17,11 @@ body{margin:0}
 .wb-hero{padding:84px 24px 0;overflow:hidden}.wb-hero .wb-sub{margin:22px 0 30px}.wb-hero .wb-fine{margin-top:15px}
 .wb-mac{position:relative;width:1440px;left:50%;margin-left:-720px}.wb-mac>img{-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}.wb-mac>img{width:100%;height:auto}.wb-hero .wb-mac{margin-top:34px}
 .wb-cat{position:absolute;aspect-ratio:1435/1015}.wb-cat svg{display:block;width:100%;height:100%;overflow:visible}
+/* the hero laptop: a second picture of the same laptop, lit at night, fades in on top while the pointer is on it */
+.wb-lamp .wb-moon{opacity:0;transition:opacity .7s cubic-bezier(.4,0,.2,1);will-change:opacity}.wb-lamp .wb-sun{transition:opacity .45s cubic-bezier(.4,0,.2,1);will-change:opacity}.wb-lamp>img.wb-moon{position:absolute;inset:0}
+.wb .wb-hit{position:absolute;inset:0;z-index:2;cursor:default;-webkit-tap-highlight-color:transparent;clip-path:polygon(13.9% 4.1%,86.1% 4.1%,86.5% 9%,84.1% 69%,91.3% 88.5%,91% 92%,9% 92%,8.7% 88.5%,15.9% 69%,13.5% 9%)}
+.wb-hit:focus-visible~.wb-moon,.wb-lamp[data-on=yes] .wb-moon{opacity:1}.wb-hit:focus-visible~.wb-sun,.wb-lamp[data-on=yes] .wb-sun{opacity:0}
+@media (hover:hover){.wb-hit:hover~.wb-moon{opacity:1}.wb-hit:hover~.wb-sun{opacity:0}}
 .wb-how{padding:110px 24px 0}.wb-how .wb-sub{margin-top:20px}.wb-keys{width:min(940px,100%);height:auto;margin:14px auto 0;-webkit-mask:linear-gradient(#000 82%,transparent),linear-gradient(90deg,transparent,#000 4.5%,#000 95.5%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(#000 82%,transparent),linear-gradient(90deg,transparent,#000 4.5%,#000 95.5%,transparent);mask-composite:intersect}
 .wb-grid{margin-top:70px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .wb-grid article{height:520px;padding:42px 42px 0;border-radius:30px;background:#F5F5F7;overflow:hidden;display:flex;flex-direction:column}
@@ -72,7 +77,7 @@ body{margin:0}
 .wb .wb-doc{max-width:768px;margin:0 auto;padding:84px 24px 130px;text-align:left}
 .wb .wb-doc h1{font-size:64px;letter-spacing:-2px;margin-bottom:22px}
 .wb .wb-doc h2{margin-top:44px;font-size:26px;line-height:1.2;letter-spacing:-.5px}
-.wb .wb-doc p,.wb-doc ul{font-size:17px;color:#424245}.wb .wb-doc p{margin-top:0}.wb .wb-doc h2+p,.wb-doc h2+ul{margin-top:10px}.wb-doc ul{list-style:disc;padding-left:22px}.wb-doc li+li{margin-top:6px}
+.wb .wb-doc p,.wb-doc ul{font-size:17px;color:#424245}.wb .wb-doc p{margin-top:0}.wb .wb-doc p+p{margin-top:10px}.wb .wb-doc h2+p,.wb-doc h2+ul{margin-top:10px}.wb-doc ul{list-style:disc;padding-left:22px}.wb-doc li+li{margin-top:6px}
 .wb .wb-doc .wb-date{margin:-8px 0 22px;font-size:14px;color:var(--sec)}
 .wb-doc a{color:#0066CC;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
 .wb-lost{padding:84px 24px 130px}.wb-lost>.cat-black{width:268px;height:190px;margin:0 auto 10px}.wb-lost svg{display:block;width:100%;height:100%;overflow:visible}.wb .wb-lost h1{font-size:64px;letter-spacing:-2px}.wb-lost .wb-sub{margin:18px 0 30px}

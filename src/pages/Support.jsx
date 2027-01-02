@@ -17,14 +17,21 @@ export default function Support() {
 
       <h2>Why does it copy instead of paste?</h2>
       <p>
-        Pasting for you is optional. To allow it, open System Settings → Privacy &amp; Security →
-        Accessibility and switch on Clipurr. Without it, pick a clip and press ⌘V yourself.
+        Pasting for you is optional. To turn it on, open Settings → Permissions in Clipurr, choose
+        “Paste it for me” and allow it on your Mac. Otherwise, pick a clip and press ⌘V yourself.
       </p>
 
       <h2>How do I keep something from being saved?</h2>
       <p>
         In Settings → Privacy you can pause saving, leave out apps such as your password manager,
-        and have old clips deleted automatically.
+        and have old clips deleted automatically. You can also lock your clips with Touch ID or
+        your Mac’s password.
+      </p>
+
+      <h2>How do I move my clips to a new Mac?</h2>
+      <p>
+        In Settings → Backup, choose Save a Backup, and copy the file to your new Mac. Then choose
+        Restore there. The file isn’t encrypted, so keep it somewhere safe.
       </p>
 
       <h2>How do I delete my history?</h2>
@@ -35,9 +42,9 @@ export default function Support() {
 
       <h2>What happens after the 7-day trial?</h2>
       <p>
-        Clipurr asks if you’d like to keep it. It’s one payment through the App Store, not a
-        subscription, and you’re only charged if you choose to buy. Your clips stay on your Mac
-        either way.
+        Clipurr stops saving and your clips lock until you pay once through the App Store. It’s not
+        a subscription, and you’re only charged if you choose to buy. Your clips stay on your Mac
+        either way, and you can still back them up.
       </p>
 
       <h2>I already paid. How do I unlock another Mac?</h2>

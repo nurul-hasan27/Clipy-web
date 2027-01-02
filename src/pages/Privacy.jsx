@@ -4,7 +4,7 @@ export default function Privacy() {
   return (
     <article className="wb-doc">
       <h1>Privacy policy</h1>
-      <p className="wb-date">Last updated: 1 January 2027</p>
+      <p className="wb-date">Last updated: 2 January 2027</p>
       <p>
         Clipurr keeps a history of what you copy so you can use it again. That history stays on
         your Mac. We don’t collect any data from the app.
@@ -16,7 +16,12 @@ export default function Privacy() {
         <li>The name of the app you copied from.</li>
         <li>
           If you choose a screenshots folder, references to new screenshots there. Clipurr moves
-          them to another folder only if you ask it to.
+          them to a folder in Pictures, unless you choose another folder or “Don’t move” in
+          Settings.
+        </li>
+        <li>
+          Words in copied pictures and screenshots, so you can search them. Your Mac finds them
+          itself, and you can turn this off.
         </li>
       </ul>
 
@@ -25,11 +30,21 @@ export default function Privacy() {
         Only on your Mac, in the app’s private folder. Clipurr has no server and never sends your
         clips anywhere. If you back up your Mac, your history may be part of that backup.
       </p>
+      <p>
+        Clipurr makes a backup file only when you ask, and saves it where you choose. The file
+        isn’t encrypted, so keep it somewhere safe.
+      </p>
+
+      <h2>Touch ID</h2>
+      <p>
+        If you lock your clips, macOS checks your fingerprint or password and tells Clipurr only
+        yes or no.
+      </p>
 
       <h2>Pasting for you</h2>
       <p>
         If you allow it, Clipurr presses ⌘V for you when you pick a clip. It can’t see what you
-        type or what’s in other apps. You can turn this off at any time in System Settings.
+        type or what’s in other apps. You can turn this off at any time in Settings.
       </p>
 
       <h2>What we collect</h2>

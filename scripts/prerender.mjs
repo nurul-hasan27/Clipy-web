@@ -3,8 +3,8 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { NOT_FOUND, ROUTES, render } from "../node_modules/.clipurr-ssr/server.js";
 
-// Vercel provides the project's current production domain, so a renamed domain needs no change here.
-const site = `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL ?? "clipy-lac.vercel.app"}`;
+// The public address, used in canonical links, link previews, robots.txt and sitemap.xml.
+const site = "https://clipurr.vercel.app";
 const template = readFileSync("dist/index.html", "utf8");
 const escape = (text) => text.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 

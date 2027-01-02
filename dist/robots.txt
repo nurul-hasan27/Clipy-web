@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://clipy-lac.vercel.app/sitemap.xml
+Sitemap: https://clipurr.vercel.app/sitemap.xml

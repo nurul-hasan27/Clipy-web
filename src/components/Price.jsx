@@ -8,7 +8,7 @@ export default function Price() {
       <h2>Pay once. That’s it.</h2>
       <p className="wb-sub">Free for 7 days. Then {PRICE}, yours to keep.</p>
       <StoreButton />
-      <p className="wb-fine">macOS 13 or later. Macs with Apple silicon.</p>
+      <p className="wb-fine">macOS 13 or later. Works on Apple silicon and Intel Macs.</p>
     </section>
   );
 }

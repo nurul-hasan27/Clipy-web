@@ -15,8 +15,8 @@ export default function Privacy() {
         <li>Text, links, images and references to files you copy.</li>
         <li>The name of the app you copied from.</li>
         <li>
-          If you choose a screenshots folder, references to new screenshots there. Clipurr moves
-          them to a folder in Pictures, unless you choose another folder or “Don’t move” in
+          References to new screenshots saved in Pictures &gt; Clipurr, or in a screenshots folder
+          you choose. Clipurr moves them to a folder in Pictures, unless you choose another folder or “Don’t move” in
           Settings.
         </li>
         <li>

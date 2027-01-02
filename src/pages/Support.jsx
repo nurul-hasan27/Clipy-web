@@ -21,6 +21,16 @@ export default function Support() {
         “Paste it for me” and allow it on your Mac. Otherwise, pick a clip and press ⌘V yourself.
       </p>
 
+      <h2>I allowed pasting, but it doesn’t work.</h2>
+      <p>Quit Clipurr and open it again so it notices the permission.</p>
+
+      <h2>Where do my screenshots go?</h2>
+      <p>
+        Choose the folder your Mac saves screenshots in, usually Desktop. Clipurr adds new ones to
+        your clips and moves them to Pictures &gt; Clipurr. You can choose another folder or “Don’t
+        move” in Settings.
+      </p>
+
       <h2>How do I keep something from being saved?</h2>
       <p>
         In Settings → Privacy you can pause saving, leave out apps such as your password manager,
@@ -60,7 +70,7 @@ export default function Support() {
       </p>
 
       <h2>What do I need?</h2>
-      <p>macOS 13 or later, on a Mac with Apple silicon (M1 or newer).</p>
+      <p>macOS 13 or later, on a Mac with Apple silicon or Intel.</p>
     </article>
   );
 }
